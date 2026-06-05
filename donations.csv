@@ -1,0 +1,5 @@
+id,donor_name,donor_contact,category,item_name,quantity,expiry_date,location,status
+1,Green Cafe,9876543210,Food,Vegetable sandwiches,40,2026-06-01,Connaught Place,Available
+2,Riya Sharma,9876501234,Clothes,Winter jackets,12,,Karol Bagh,Available
+3,MedCare Store,9123456780,Essentials,Sanitary kits,30,2026-08-15,Lajpat Nagar,Claimed
+4,AAsha Clinic,977567765,Medicine,Cold and fever medicine,40,2027-10-23,Karol Bagh,Available

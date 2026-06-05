@@ -1,0 +1,4 @@
+match_id,donation_id,need_id,score,status
+1,1,1,70,Suggested
+2,2,2,75,Suggested
+3,4,5,85,Suggested
